@@ -1,13 +1,16 @@
-// Seleciona o botão que muda o tema do site.
-var botao = document.getElementById('tema');
+var start = document.getElementById('start');
+start.addEventListener('click', function() {
+    document.getElementById('jornada').scrollIntoView();
+});
 
+var botao = document.getElementById('botao');
+var servicos = document.getElementById('servicos');
 botao.addEventListener('click', function() {
-    document.body.classList.toggle('escuro');
-
-    // Altera o texto do botão de acordo com o tema atual.
-    if (document.body.classList.contains('escuro')) {
-        botao.textContent = 'Tema claro';
+    if (servicos.hidden) {
+        servicos.hidden = false;
+        botao.textContent = 'Ocultar serviços -';
     } else {
-        botao.textContent = 'Tema escuro';
+        servicos.hidden = true;
+        botao.textContent = 'Conhecer serviços +';
     }
 });
