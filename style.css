@@ -1,0 +1,59 @@
+/* Configurações gerais */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f4ed;
+    color: #292723;
+    line-height: 1.6;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px 7%;
+    border-bottom: 1px solid #d9cfc0;
+}
+a { color: inherit; text-decoration: none; }
+.marca { font-size: 24px; font-weight: bold; }
+nav { display: flex; gap: 20px; }
+nav a:hover { text-decoration: underline; }
+button, .botao {
+    display: inline-block;
+    background-color: #a94416;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-size: 14px;
+    cursor: pointer;
+}
+main { max-width: 1050px; margin: auto; padding: 0 24px; }
+section { padding: 45px 0; border-bottom: 1px solid #d9cfc0; }
+.inicio { display: flex; align-items: center; gap: 40px; }
+.inicio div { flex: 1; }
+.inicio img { width: 36%; }
+h1 { font-size: 42px; line-height: 1.2; margin: 15px 0; }
+h2 { font-size: 28px; margin-top: 0; }
+.destaque { color: #a94416; font-size: 13px; font-weight: bold; }
+.habilidades { display: flex; flex-wrap: wrap; gap: 10px; }
+.habilidades span { border: 1px solid #b7a795; padding: 6px 14px; border-radius: 5px; }
+.projetos { display: flex; gap: 16px; }
+article { flex: 1; background-color: #fff; border: 1px solid #d9cfc0; border-radius: 10px; padding: 20px; }
+article h3 { margin: 10px 0; }
+footer { text-align: center; padding: 24px; font-size: 14px; }
+/* Tema escuro */
+.escuro { background-color: #222222; color: #f8f4ed; }
+.escuro article { background-color: #303030; border-color: #555; }
+.escuro .destaque { color: #ffad80; }
+.escuro section, .escuro header { border-color: #555; }
+/* Adaptação para celular */
+@media (max-width: 700px) {
+    header { justify-content: center; }
+    .inicio, .projetos { flex-direction: column; }
+    .inicio img { width: 75%; max-width: 260px; }
+    h1 { font-size: 32px; }
+    section { padding: 30px 0; }
+}
