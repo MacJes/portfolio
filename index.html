@@ -1,55 +1,130 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gisele | Minha jornada na tecnologia</title>
+    <title>MJ | Dev Playground</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
+
 <body>
+
     <header>
-        <a class="marca" href="#inicio">MJ.dev</a>
+        <strong>MJ / DEV PLAYGROUND</strong>
+
         <nav>
-            <a href="#sobre">Sobre</a>
+            <a href="#inicio">Start</a>
+            <a href="#jornada">Jornada</a>
             <a href="#projetos">Projetos</a>
-            <a href="#contato">Contato</a>
+            <a href="#macjes">MacJes</a>
         </nav>
-        <button id="tema">Tema escuro</button>
     </header>
+
     <main>
+
         <section id="inicio" class="inicio">
             <div>
-                <p class="destaque">ESTUDANTE DE CIÊNCIA DA COMPUTAÇÃO</p>
-                <h1>Olá, eu sou a Gisele!</h1>
-                <p>Gosto de entender como a tecnologia funciona e transformar ideias em soluções. Estou construindo minha jornada entre programação e informática.</p>
-                <a class="botao" href="#projetos">Conheça meus projetos</a>
+                <p class="destaque">PLAYER 01 / ONLINE</p>
+
+                <h1>Olá, eu sou a Gisele.</h1>
+
+                <p>
+                    Estudante de Ciência da Computação, técnica em informática
+                    e empreendedora. Meu playground é a tecnologia.
+                </p>
+
+                <button id="start">Iniciar jornada &gt;</button>
             </div>
-            <img src="imagens/computador.svg" alt="Ilustração de um computador com código na tela">
+
+            <img src="imagens/computador.svg" alt="Computador em pixel art">
         </section>
-        <section id="sobre">
-            <h2>Um pouco sobre mim</h2>
-            <p>Sou técnica em Informática pelo IFB e estudante do segundo semestre de Ciência da Computação no UDF. Também trabalho com manutenção de computadores e serviços digitais na MacJes.</p>
-            <h3>Tecnologias que estudo e utilizo</h3>
-            <div class="habilidades">
-                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>SQL</span><span>C</span><span>Git e GitHub</span>
+
+        <section id="jornada">
+            <p class="destaque">FASE 01</p>
+            <h2>Minha jornada</h2>
+
+            <div class="cards">
+                <article>
+                    <h3>2020 - 2023</h3>
+                    <p>Técnico em Informática - IFB.</p>
+                </article>
+
+                <article>
+                    <h3>2025 - 2026</h3>
+                    <p>Experiência com atendimento e vendas na TACO e estágio no SESC.</p>
+                </article>
+
+                <article>
+                    <h3>2026</h3>
+                    <p>Estágio na ECOINF: desenvolvimento web, landing pages e Git.</p>
+                </article>
+
+                <article>
+                    <h3>Atualmente</h3>
+                    <p>Ciência da Computação - UDF, segundo semestre.</p>
+                </article>
             </div>
         </section>
+
         <section id="projetos">
+            <p class="destaque">FASE 02</p>
             <h2>Meus projetos</h2>
-            <div class="projetos">
-                <article><p class="destaque">01 / WEB</p><h3>Orçamento Solar</h3><p>Sistema web voltado à criação de orçamentos de energia solar.</p><small>Python e Django</small></article>
-                <article><p class="destaque">02 / SISTEMA</p><h3>Sistema de Estoque</h3><p>Projeto para organizar o cadastro e o controle de produtos.</p><small>Python e Django</small></article>
-                <article><p class="destaque">03 / FACULDADE</p><h3>Portfólio pessoal</h3><p>Site criado para apresentar minha trajetória e praticar desenvolvimento web.</p><small>HTML, CSS e JavaScript</small></article>
+
+            <div class="cards">
+                <article>
+                    <h3>Orçamento Solar</h3>
+                    <p>Sistema web de orçamentos com Django.</p>
+                </article>
+
+                <article>
+                    <h3>Sistema de estoque</h3>
+                    <p>Projeto para organizar produtos e registros.</p>
+                </article>
+
+                <article>
+                    <h3>Dev Playground</h3>
+                    <p>Portfólio acadêmico em HTML, CSS e JavaScript.</p>
+                </article>
+            </div>
+
+            <h3>Minhas ferramentas</h3>
+
+            <p>HTML / CSS / JavaScript / Python / Django / SQL / Git / C</p>
+        </section>
+
+        <section id="macjes">
+            <p class="destaque">FASE 03</p>
+            <h2>MacJes</h2>
+
+            <p>
+                Minha empresa de informática e serviços digitais.
+                Trabalho com manutenção de computadores, formatação,
+                upgrades e desenvolvimento de sites.
+            </p>
+
+            <button id="botao">Conhecer serviços +</button>
+
+            <div id="servicos" hidden>
+                <p>
+                    Formatação, limpeza interna, SSD e RAM,
+                    desenvolvimento web e serviços digitais.
+                </p>
             </div>
         </section>
-        <section id="contato">
-            <h2>Vamos conversar?</h2>
-            <p>Conheça meus trabalhos e acompanhe minha evolução na tecnologia.</p>
-            <a class="botao" href="https://github.com/MacJes">GitHub</a>
-            <a class="botao" href="https://www.instagram.com/macjes_/">Instagram</a>
-        </section>
+
     </main>
-    <footer>Gisele Macedo | Projeto acadêmico - 2026</footer>
+
+    <footer>
+        <p>GAME SAVED / 2026</p>
+
+        <a href="https://github.com/MacJes">GitHub</a>
+        <span> | </span>
+        <a href="https://www.instagram.com/mj.bug/">Instagram</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+
 </body>
+
 </html>
